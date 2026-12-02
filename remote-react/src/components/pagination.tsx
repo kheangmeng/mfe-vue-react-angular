@@ -7,7 +7,7 @@ export function Pagination({total=10}: {total:number}) {
   const range = Array.from({ length: rows }, (el, index) => index + 1);
 
   return (
-    <div className="mt-16 flex justify-center items-center gap-4">
+    <div className="dark:text-black mt-16 flex justify-center items-center gap-4">
       <button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-container transition-colors">
         <ChevronLeft />
       </button>

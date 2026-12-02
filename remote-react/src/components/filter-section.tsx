@@ -6,7 +6,7 @@ export function FilterSection() {
   const currOrigin = "";
 
   return (
-    <aside className="w-full lg:w-64 flex-shrink-0 space-y-8">
+    <aside className="dark:text-black w-full lg:w-64 flex-shrink-0 space-y-8">
       <div>
         <h3 className="font-headline-md text-headline-md mb-4 text-primary">Filter By</h3>
         <div className="h-px bg-outline-variant w-full mb-6"></div>

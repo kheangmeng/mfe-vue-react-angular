@@ -20,7 +20,7 @@ export function CardItem(item: ItemProp & ItemModel) {
 
   return (
     <div
-      className="group flex flex-col bg-surface-container-low rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 border border-outline-variant/30"
+      className="group flex flex-col bg-surface-container-low rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 border border-outline-variant/30 dark:bg-gray-200"
       onClick={(e) => {
         // router.push(`/filters/${item.id}`);
       }}
@@ -37,9 +37,9 @@ export function CardItem(item: ItemProp & ItemModel) {
           </div>
         )}
       </div>
-      <div className="p-6 flex flex-col flex-grow">
+      <div className="dark:text-black p-6 flex flex-col flex-grow">
         <div className="flex justify-between items-start mb-2">
-          <h3 className="font-headline-md text-headline-md text-primary">{item.name}</h3>
+          <h3 className="font-headline-md text-headline-md text-brown-500">{item.name}</h3>
           <span className="font-headline-md text-primary">{formatCurrency(item.price)}</span>
         </div>
         <p className="font-label-md text-label-md text-on-secondary-container mb-4">Medium Roast</p>

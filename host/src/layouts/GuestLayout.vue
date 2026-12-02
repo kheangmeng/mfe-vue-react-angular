@@ -20,7 +20,7 @@ const icons = ['mdi-facebook', 'mdi-twitter', 'mdi-linkedin', 'mdi-instagram']
       </v-btn>
     </v-app-bar>
 
-    <v-main class="d-flex align-center justify-center bg-blue-50">
+    <v-main class="d-flex align-center justify-center min-h-screen bg-blue-50">
       <v-container>
         <router-view />
       </v-container>

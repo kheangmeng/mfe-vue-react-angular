@@ -1,7 +1,7 @@
 export function SortItem() {
 
   return (
-    <div className="flex items-center gap-2 font-label-md text-on-surface-variant">
+    <div className="dark:text-black flex items-center gap-2 font-label-md text-on-surface-variant">
       <span>Sort by:</span>
       <select
         className="bg-transparent border-none focus:ring-0 font-bold text-primary cursor-pointer p-0"

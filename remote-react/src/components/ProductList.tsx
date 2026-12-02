@@ -96,7 +96,7 @@ export function ProductList({ searchParams }: { searchParams: ItemQuery }) {
           <FilterSection />
 
           <div className="flex-grow">
-            <div className="flex justify-between items-center mb-8">
+            <div className="dark:text-black flex justify-between items-center mb-8">
               <span className="font-body-md text-on-surface-variant">Showing {items.length} results</span>
               <SortItem />
             </div>
