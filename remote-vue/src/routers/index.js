@@ -8,7 +8,7 @@ const router = createRouter({
 })
 
 router.beforeEach((to, from, next) => {
-  console.log('vue base::', import.meta.env.BASE_URL)
+  // console.log('vue base::', import.meta.env.BASE_URL)
   // const authStore = useAuthStore()
   // const hasToken = authStore.auth.hasAuthenticated || localStorage.getItem('token')
 
