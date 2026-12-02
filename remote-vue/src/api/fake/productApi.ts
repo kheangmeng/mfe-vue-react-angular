@@ -7,7 +7,6 @@ export async function handleFetchProducts(
   pagination: Pagination,
 ): Promise<{ products: ProductList[]; message: string }> {
   await delay(300)
-  console.log('pagination:', pagination)
   return {
     products: generateFakeProduct(pagination.limit),
     message: 'Products fetched successfully',

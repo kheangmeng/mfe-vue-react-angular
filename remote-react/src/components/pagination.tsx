@@ -1,4 +1,4 @@
-// import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { ChevronLeft, ChevronRight } from 'lucide-react'
 
 export function Pagination({total=10}: {total:number}) {
   const limit = 6;
@@ -8,9 +8,9 @@ export function Pagination({total=10}: {total:number}) {
 
   return (
     <div className="mt-16 flex justify-center items-center gap-4">
-      {/* <button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-container transition-colors">
+      <button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-container transition-colors">
         <ChevronLeft />
-      </button> */}
+      </button>
       {
         range.map((el, index) =>
           offset === index ?
@@ -28,9 +28,9 @@ export function Pagination({total=10}: {total:number}) {
             </button>
         )
       }
-      {/* <button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-container transition-colors">
+      <button className="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-secondary-container transition-colors">
         <ChevronRight />
-      </button> */}
+      </button>
     </div>
   )
 }

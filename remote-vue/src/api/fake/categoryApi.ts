@@ -7,7 +7,6 @@ export async function handleFetchCategories(
   pagination: Pagination,
 ): Promise<{ categories: CategoryResponse[]; message: string }> {
   await delay(300)
-  console.log('pagination:', pagination)
   return {
     categories: generateFakeCategory(10),
     message: 'Categories fetched successfully',
