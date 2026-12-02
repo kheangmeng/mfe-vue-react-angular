@@ -30,6 +30,8 @@ const VueDashboardProduct = {
     }),
 }
 
+
+console.log('host base::', import.meta.env.BASE_URL)
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
@@ -40,11 +42,6 @@ const router = createRouter({
       children: [
         { path: '/', component: ReactProducts },
       ]
-    },
-    { 
-      path: '/products',
-      name: 'publish-products',
-      component: ReactProducts,
     },
     {
       path: '/dashboard',
