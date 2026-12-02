@@ -36,19 +36,19 @@ jobs:
         run: npm run build -w remote-react
         env:
           NODE_ENV: production
-          BASE_PATH: /${{ github.event.repository.name }}/remote-react/
+          BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: Build Remote Vue
         run: npm run build -w remote-vue
         env:
           NODE_ENV: production
-          BASE_PATH: /${{ github.event.repository.name }}/remote-vue/
+          BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: Build Remote Angular
         run: npm run build -w remote-angular
         env:
           NODE_ENV: production
-          BASE_PATH: /${{ github.event.repository.name }}/remote-angular/
+          BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: Build Host application
         run: npm run build -w host

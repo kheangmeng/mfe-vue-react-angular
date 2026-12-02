@@ -14,7 +14,6 @@ import App from './App.vue'
  *   mount(el, props) -> { update(props), unmount() }
  */
 export function mount(el, props = {}) {
-  console.log('vue basess:', import.meta.env.BASE_PATH, import.meta.env.NODE_ENV)
   const state = reactive({ ...props })
   const vuetify = createVuetify({
     components,
