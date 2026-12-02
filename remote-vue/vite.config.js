@@ -4,7 +4,14 @@ import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 import { federation } from '@module-federation/vite'
 
+const getBasePath = () => {
+  if (process.env.BASE_PATH) {
+    return process.env.BASE_PATH
+  }
+  return process.env.NODE_ENV === 'production' ? '/mfe-vue-react-angular/' : '/'
+}
 export default defineConfig({
+  base: getBasePath(),
   plugins: [
     vue(),
     tailwindcss(),
