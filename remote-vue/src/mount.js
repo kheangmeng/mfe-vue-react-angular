@@ -1,5 +1,12 @@
 import './style.css'
+import '@mdi/font/css/materialdesignicons.css'
 import { createApp, reactive, h } from 'vue'
+import 'vuetify/styles'
+import { createVuetify } from 'vuetify'
+import { createPinia } from 'pinia'
+import * as components from 'vuetify/components'
+import * as directives from 'vuetify/directives'
+import routers from './routers'
 import App from './App.vue'
 
 /**
@@ -8,7 +15,15 @@ import App from './App.vue'
  */
 export function mount(el, props = {}) {
   const state = reactive({ ...props })
+  const vuetify = createVuetify({
+    components,
+    directives,
+    icons: { defaultSet: 'mdi' },
+  })
   const app = createApp({ render: () => h(App, state) })
+  app.use(createPinia())
+  app.use(vuetify)
+  app.use(routers)
   app.mount(el)
   return {
     update: (p) => Object.assign(state, p),

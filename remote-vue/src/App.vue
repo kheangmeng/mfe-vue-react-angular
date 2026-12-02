@@ -20,7 +20,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section class="cart">
+  <!-- <section class="cart">
     <h2 class="text-xl font-bold text-green-500">🟢 Cart (Vue {{ version }})</h2>
     <p>Owner: <strong>{{ user }}</strong></p>
     <p v-if="!items.length">Cart is empty. Add something from the React app!</p>
@@ -30,7 +30,8 @@ onBeforeUnmount(() => {
     <p><strong>Total: ${{ total }}</strong>
       <button v-if="items.length" @click="clear">Clear</button>
     </p>
-  </section>
+  </section> -->
+  <router-view />
 </template>
 
 <style scoped>

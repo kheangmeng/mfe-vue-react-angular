@@ -4,7 +4,9 @@ import { createApplication } from '@angular/platform-browser'
 import {
   createComponent,
 } from '@angular/core'
-import { AppComponent } from './app.component'
+import { provideCharts, withDefaultRegisterables } from 'ng2-charts';
+// import { AppComponent } from './app.component'
+import { Dashboard } from './dashboard/dashboard'
 
 /**
  * Same mount contract as the React and Vue remotes:
@@ -15,13 +17,15 @@ export async function mount(el: HTMLElement, props: Record<string, unknown> = {}
   // Zoneless: no zone.js, so Angular doesn't monkey-patch globals
   // (setTimeout, Promise, addEventListener...) shared with the other MFEs.
   const appRef = await createApplication({
-    providers: [],
+    providers: [
+      provideCharts(withDefaultRegisterables()),
+    ],
   })
 
   const host = document.createElement('div')
   el.appendChild(host)
 
-  const cmp = createComponent(AppComponent, {
+  const cmp = createComponent(Dashboard, {
     environmentInjector: appRef.injector,
     hostElement: host,
   })

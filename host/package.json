@@ -11,9 +11,11 @@
     "@tailwindcss/vite": "^4.3.4",
     "tailwindcss": "^4.3.4",
     "vue": "^3.5.0",
-    "vue-router": "^4.5.0"
+    "vue-router": "^4.5.0",
+    "vuetify": "^4.3.5"
   },
   "devDependencies": {
+    "@mdi/font": "^7.4.47",
     "@module-federation/vite": "^1.2.0",
     "@vitejs/plugin-vue": "^6.0.10",
     "vite": "^8.3.5"

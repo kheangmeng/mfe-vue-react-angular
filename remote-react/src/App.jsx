@@ -1,4 +1,7 @@
-import React, { useState } from 'react'
+'use client'
+
+import React, { useState } from 'react';
+import { TelegramProvider } from './components/telegram-provider';
 
 const PRODUCTS = [
   { id: 1, name: 'Mechanical Keyboard', price: 89 },
@@ -16,19 +19,21 @@ export default function App({ user = 'guest' }) {
   }
 
   return (
-    <section style={{ border: '2px solid #61dafb', borderRadius: 8, padding: 16 }}>
-      <h2 className="text-xl font-bold text-blue-500">⚛️ Products (React {React.version})</h2>
-      <p>Browsing as <strong>{user}</strong></p>
-      <ul style={{ listStyle: 'none', padding: 0 }}>
-        {PRODUCTS.map((p) => (
-          <li key={p.id} style={{ margin: '8px 0' }}>
-            {p.name} — ${p.price}{' '}
-            <button onClick={() => addToCart(p)}>
-              Add to cart {added.includes(p.id) ? '✓' : ''}
-            </button>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <TelegramProvider>
+      <section style={{ border: '2px solid #61dafb', borderRadius: 8, padding: 16 }}>
+        <h2 className="text-xl font-bold text-blue-500">⚛️ Products (React {React.version})</h2>
+        <p>Browsing as <strong>{user}</strong></p>
+        <ul style={{ listStyle: 'none', padding: 0 }}>
+          {PRODUCTS.map((p) => (
+            <li key={p.id} style={{ margin: '8px 0' }}>
+              {p.name} — ${p.price}{' '}
+              <button onClick={() => addToCart(p)}>
+                Add to cart {added.includes(p.id) ? '✓' : ''}
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </TelegramProvider>
   )
 }

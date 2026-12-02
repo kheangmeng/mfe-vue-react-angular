@@ -1,4 +1,4 @@
-import { Component, Input, VERSION, computed, signal, OnInit, OnDestroy } from '@angular/core'
+import { Component, VERSION, computed, signal, OnInit, OnDestroy } from '@angular/core'
 import { CurrencyPipe } from '@angular/common'
 
 interface Product { id: number; name: string; price: number }
@@ -10,7 +10,7 @@ interface Product { id: number; name: string; price: number }
   template: `
     <section class="box">
       <h2 class="text-xl font-bold text-red-500">🅰️ Checkout (Angular {{ version }})</h2>
-      <p>Customer: <strong>{{ user }}</strong></p>
+      <!-- <p>Customer: <strong>{{ user }}</strong></p> -->
 
       @if (items().length === 0) {
         <p>Nothing to check out yet.</p>
@@ -39,7 +39,7 @@ interface Product { id: number; name: string; price: number }
 })
 export class AppComponent implements OnInit, OnDestroy {
   // Plain @Input works with cmp.setInput() from the mount function
-  @Input() user = 'guest'
+  // @Input() user = 'guest'
 
   version = VERSION.full
   items = signal<Product[]>([])

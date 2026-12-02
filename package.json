@@ -13,6 +13,7 @@
     "preview": "concurrently \"npm run preview -w host\" \"npm run preview -w remote-react\" \"npm run preview -w remote-vue\" \"npm run preview -w remote-angular\""
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "concurrently": "^9.0.0"
   }
 }
